@@ -1,0 +1,30 @@
+========================================
+THE LAST TRAIN - GAME SUMMARY
+========================================
+Result: VICTORY
+Final score: 520 / 520
+Remaining Energy: 19
+Remaining Time: 0
+
+OBJECTIVE CHECKLIST
+Master Key collected: YES
+Clue 4 discovered: YES
+Clue 2 discovered: YES
+Clue 7 discovered: YES
+Cabinet unlocked: YES
+Train Key collected: YES
+Fuse collected: YES
+Fuse installed: YES
+Lift Pass collected: YES
+Lift 2 active: YES
+Passenger rescued: YES
+Cat Carrier collected: YES
+Cat secured: YES
+Train prepared: YES
+Mission won: YES
+Mission failed: NO
+
+SESSION AUDIT (FINAL STATE)
+Objective flags completed (excluding outcome): 14 / 14
+Energy depleted: NO
+Time depleted: YES
