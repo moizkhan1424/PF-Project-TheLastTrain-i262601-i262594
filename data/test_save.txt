@@ -1,0 +1,5 @@
+new 1 1
+move 1 2
+inspect
+collect <
+pause

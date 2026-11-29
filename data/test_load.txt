@@ -1,0 +1,4 @@
+load
+collect <
+objectives
+quit
